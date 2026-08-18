@@ -1,5 +1,18 @@
 <p align="center">
-  <img src="massive_dynamic.svg" width="110" alt="Massive Dynamic">
+  <a href="https://soul23.mx">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_wh.png">
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png">
+      <img
+        src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png"
+        width="110"
+        alt="Soul:23">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">Massive Dynamic — Industrial Dashboard Demo</h1>
@@ -9,12 +22,18 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.12-3a3a3a?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Flask-3a3a3a?style=flat-square&logo=flask&logoColor=white" alt="Flask">
-  <img src="https://img.shields.io/badge/PWA-3a3a3a?style=flat-square&logo=pwa&logoColor=white" alt="PWA">
+  <img src="https://img.shields.io/badge/Python-3a3a3a?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Flask-3a3a3a?style=flat-square&logo=flask&logoColor=white">
+  <img src="https://img.shields.io/badge/PWA-3a3a3a?style=flat-square&logo=pwa&logoColor=white">
 </p>
 
 ---
+
+## Description
+
+Demo de dashboard industrial con datos sintéticos que simulan 12 meses de producción (1,797 órdenes, Ene–Dic 2026) para 5 líneas de manufactura: KPIs de producción con filtro por período (7d–180d) y por línea, gráfico de producción diaria actualizable y sección de logística (OTD, Fill Rate, Past Due, Backorder).
+
+Construido con Python 3.12, Flask y PWA.
 
 ## Propósito
 
